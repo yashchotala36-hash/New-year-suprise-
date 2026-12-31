@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d2b">
+<title>For Ananya — Our Little 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#080d2b;--blue:#111b49;--gold:#ffd66e;--cream:#fff6df;--pink:#ff8fb6;--muted:#c4c9e4}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#c89b69;color:var(--cream);font-family:Manrope,Arial,sans-serif}
+body{min-height:100svh;display:flex;justify-content:center;align-items:flex-start;padding:18px 12px 30px;overflow-x:hidden}
+.paper-bg{position:fixed;inset:0;z-index:0;background:radial-gradient(#fff2d51a 1px,transparent 1.5px),linear-gradient(135deg,#c89b69,#d5aa7a 55%,#b9855b);background-size:21px 21px,auto}
+.paper-bg:after{content:"✦   ·     ✧       ·    ✦      ·       ✧";position:absolute;inset:12% 2%;color:#68462c55;font-size:20px;line-height:8;word-spacing:24px;pointer-events:none}
+.shell{position:relative;z-index:1;width:min(100%,490px);min-height:calc(100svh - 40px);display:flex;flex-direction:column;align-items:center}
+.polaroid{position:relative;width:100%;min-height:min(720px,calc(100svh - 65px));background:#fffdf1;padding:13px 13px 58px;box-shadow:0 15px 38px #4e301f55;transform:rotate(-.6deg);margin:5px 0 17px}
+.tape{position:absolute;z-index:5;top:-13px;left:50%;transform:translateX(-50%) rotate(2deg);width:120px;height:32px;background:#ffe9a8c9;box-shadow:0 2px 6px #4a342522}
+.stage{position:relative;min-height:min(650px,calc(100svh - 145px));height:100%;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#1c2b65 0%,#101940 50%,#080e2d 100%);display:flex;align-items:center;flex-direction:column;text-align:center;padding:35px 20px 25px;border:1px solid #d8d0b9}
+.stage:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1px,transparent 1.4px),radial-gradient(#fbdc8a 1px,transparent 1.5px);background-size:47px 53px,91px 83px;background-position:3px 8px,28px 21px}
+.stage>*{position:relative;z-index:1}
+.polaroid-label{position:absolute;bottom:13px;left:0;width:100%;font:700 22px Manrope,sans-serif;color:#171727;letter-spacing:-.7px;text-align:center}
+h1,h2,.script{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
+h1{font-size:clamp(34px,9vw,49px);line-height:1.05;margin:12px 0 9px;color:#fff0c1}
+h2{font-size:clamp(27px,7vw,38px);font-style:italic;color:#ffe7a0;margin:7px 0 7px}
+.script{font-size:clamp(25px,6vw,34px);font-style:italic;color:#ffe7a0}
+.sub{font-size:12px;line-height:1.7;color:#c5cbe6;max-width:330px;margin:5px auto 15px}
+.bigyear{font:700 clamp(37px,10vw,55px) Manrope,sans-serif;color:#ffd34e;text-shadow:0 0 20px #ffcf4c55;margin:3px 0}
+.nameglow{font:clamp(35px,10vw,48px) 'Great Vibes',cursive;color:#ffb3d0;text-shadow:0 0 17px #ff7eb4aa;margin:0 0 10px}
+button{border:0;border-radius:30px;padding:13px 21px;background:linear-gradient(135deg,#ffe071,#ffc62e);color:#1b1831;font:700 12px Manrope,sans-serif;box-shadow:0 5px 20px #ffcf4b33;cursor:pointer;margin:8px 4px;transition:transform .18s,filter .18s}
+button:active{transform:scale(.96)}
+button.secondary{background:#fffdf5;color:#17172b}
+button.ghost{background:#ffffff0c;color:#fff1c4;border:1px solid #f7d98788;box-shadow:none}
+button:disabled{opacity:.4;cursor:not-allowed}
+.hidden{display:none!important}
+.caption{margin-top:auto;background:#fff9e9;color:#191722;width:100%;padding:19px 15px;text-align:center;font:800 clamp(17px,4.8vw,22px) Manrope,sans-serif;box-shadow:0 8px 15px #65452b22;clip-path:polygon(0 5%,8% 0,17% 4%,27% 1%,38% 5%,49% 0,60% 4%,73% 1%,86% 5%,100% 0,98% 95%,88% 100%,76% 96%,64% 100%,52% 96%,39% 100%,27% 96%,15% 100%,0 94%)}
+.scene-icon{font-size:clamp(85px,25vw,135px);line-height:1.25;margin:16px 0;filter:drop-shadow(0 0 15px #ffcd73aa);cursor:pointer;user-select:none}
+.envelope{width:180px;height:118px;position:relative;margin:36px auto 26px;cursor:pointer;filter:drop-shadow(0 8px 16px #0007);perspective:500px}
+.env-body{position:absolute;inset:0;background:#f6d18c;border:2px solid #ffe8b6;border-radius:8px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);z-index:2}
+.env-flap{position:absolute;inset:0;background:#ffe6ad;clip-path:polygon(0 0,100% 0,50% 62%);z-index:4;transform-origin:top;transition:transform .7s}
+.env-letter{position:absolute;left:12px;right:12px;bottom:5px;height:85px;background:#fff8e8;color:#43304a;border-radius:5px;z-index:1;display:grid;place-items:center;font:italic 19px 'Cormorant Garamond',serif;transition:transform .8s}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .env-letter{transform:translateY(-55px);z-index:5}
+.door{width:155px;height:220px;margin:20px auto 16px;border:7px solid #e6bf68;border-bottom-width:10px;border-radius:82px 82px 5px 5px;background:linear-gradient(90deg,#71361d,#a95a2b 45%,#6c321b);position:relative;box-shadow:0 0 25px #ffc75b44;cursor:pointer;transform-origin:left;transition:transform 1.2s}
+.door:before{content:"";position:absolute;inset:35px 17px 18px;border:2px solid #e2a75c;border-radius:48px 48px 4px 4px;box-shadow:inset 0 0 0 7px #733b20,inset 0 0 0 9px #d49a4d}
+.door:after{content:"";position:absolute;right:13px;top:112px;width:10px;height:10px;background:#ffdf8a;border-radius:50%;box-shadow:0 0 9px #ffe8a8}
+.door.open{transform:perspective(500px) rotateY(-72deg)}
+.message-box{border:1px solid #d9c17a88;background:#ffffff0b;border-radius:16px;padding:16px 15px;margin:14px 0;width:100%;color:#f7e9c9;font:14px/1.85 Manrope,sans-serif}
+.string-area{width:100%;height:225px;position:relative;margin:5px 0 10px;touch-action:pan-y}
+.string-svg{width:100%;height:100%;overflow:visible}
+.string-path{fill:none;stroke:#e4d9b7;stroke-width:2.5;stroke-dasharray:5 7;opacity:.9}
+.heart-path{fill:none;stroke:#ff82ad;stroke-width:5;stroke-linecap:round;stroke-dasharray:360;stroke-dashoffset:360;filter:drop-shadow(0 0 7px #ff7fb4);transition:stroke-dashoffset .8s}
+.heart-path.drawn{stroke-dashoffset:0}
+.dot{fill:#ffe28c;filter:drop-shadow(0 0 7px #ffe28c)}
+.tap-hint{font-size:11px;color:#bfc9e9}
+.promise-card{width:100%;padding:13px;border:1px solid #e9d18b88;border-radius:13px;background:#ffffff0b;margin:8px 0;text-align:left}
+.promise-card strong{display:block;color:#ffdf7a;font-size:11px;margin-bottom:4px}
+.promise-card p{font-size:13px;line-height:1.6;margin:0;color:#f5eafa}
+.jar{width:145px;height:175px;border:3px solid #c6d8ef;border-top:8px solid #d6b477;border-radius:22px 22px 37px 37px;margin:18px auto 12px;position:relative;background:#b6d4ff14;box-shadow:inset 0 0 24px #d4e7ff16,0 0 20px #b6d4ff22;overflow:hidden}
+.jar:before{content:"";position:absolute;top:-19px;left:40px;width:60px;height:18px;border-radius:6px;background:#b47a3e;border:2px solid #e6bd76}
+.firefly{position:absolute;width:16px;height:16px;border-radius:50%;background:#fff0a2;box-shadow:0 0 10px 5px #ffe66b99,0 0 26px 10px #ffe66b44;cursor:pointer;animation:blink 1.5s infinite alternate;touch-action:none}
+@keyframes blink{from{opacity:.35;transform:scale(.65)}to{opacity:1;transform:scale(1.12)}}
+.jar .firefly{position:absolute;animation:jarGlow 2s infinite alternate}
+@keyframes jarGlow{to{box-shadow:0 0 15px 8px #ffe66b88}}
+.progress{font-size:10px;letter-spacing:2px;color:#ffe28c;margin:8px 0}
+.blow-orb{width:120px;height:150px;margin:22px auto 16px;position:relative}
+.balloon{position:absolute;left:15px;top:0;width:90px;height:112px;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 32% 25%,#ffe8b0,#ffad54 38%,#e56c37 76%);box-shadow:0 0 35px #ff9e5a88}
+.balloon:after{content:"";position:absolute;bottom:-10px;left:39px;border-left:7px solid transparent;border-right:7px solid transparent;border-top:13px solid #df874d}
+.balloon:before{content:"";position:absolute;left:45px;top:110px;width:1px;height:35px;background:#f6d3a2}
+.count{font:700 64px Manrope,sans-serif;color:#ffe16e;text-shadow:0 0 25px #ffcf5d;min-height:78px}
+input,textarea{width:100%;border:1px solid #e4d19a;background:#fffdf5;color:#26213a;border-radius:12px;padding:13px;font:13px Manrope,sans-serif;outline:none}
+textarea{min-height:92px;resize:vertical}
+label{display:block;text-align:left;font-size:11px;color:#ffe4a1;margin:13px 0 6px}
+.footer{font:10px Manrope,sans-serif;letter-spacing:2px;color:#c4c9e4;margin-top:22px}
+.toast{font-size:11px;color:#ffdfa0;min-height:18px;margin-top:5px}
+@media(max-width:390px){body{padding:13px 9px 22px}.polaroid{padding:10px 10px 51px}.stage{padding:28px 15px 20px;min-height:calc(100svh - 135px)}.door{height:195px;width:140px}.message-box{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="paper-bg"></div>
+<main class="shell">
+ <div class="polaroid"><div class="tape"></div><div class="stage">
+  <section id="s0">
+   <div class="sub" style="margin-top:18px">A tiny little world, made just for you</div>
+   <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the envelope"><div class="env-body"></div><div class="env-letter">For Ananya ♡</div><div class="env-flap"></div></div>
+   <h2>Ek chhota sa khat…</h2>
+   <p class="sub">Tumhare liye kuch chhoti-chhoti surprises chhupi hain.</p>
+   <button id="openEnvelope">Lifafa kholo ♡</button>
+  </section>
+
+  <section id="s1" class="hidden">
+   <div class="sub">Aasmaan pe kahin bhi tap karo</div>
+   <div class="scene-icon" id="skyTap">✨</div>
+   <h1>Happy New Year</h1><div class="bigyear">2027</div><div class="nameglow">Ananya</div>
+   <p class="sub">Ek naya saal, aur tumhare liye kuch naye vaade.</p>
+   <button id="toHeart">Aage chalo ♡</button>
+  </section>
+
+  <section id="s2" class="hidden">
+   <h2>Dil banao</h2><p class="sub">Neeche diye gaye raaste par ungli se ek heart trace karo.</p>
+   <div class="string-area" id="drawArea">
+    <svg class="string-svg" viewBox="0 0 320 220" aria-label="Heart tracing area">
+     <path class="string-path" d="M160 183 C135 158 45 105 65 54 C83 10 142 31 160 73 C178 31 237 10 255 54 C275 105 185 158 160 183"/>
+     <path class="heart-path" id="heartPath" d="M160 183 C135 158 45 105 65 54 C83 10 142 31 160 73 C178 31 237 10 255 54 C275 105 185 158 160 183"/>
+     <circle class="dot" cx="160" cy="183" r="6"/>
+    </svg>
+   </div>
+   <div class="tap-hint" id="heartHint">Heart ke raaste par finger se trace karo ♡</div>
+   <button id="heartDone" disabled>Heart complete ♡</button>
+  </section>
+
+  <section id="s3" class="hidden">
+   <h2>Darwaza kholo</h2><p class="sub">Is darwaze ke peeche Yash ka ek chhota sa message hai.</p>
+   <div class="door" id="door" role="button" tabindex="0" aria-label="Open the door"></div>
+   <button id="openDoor">Darwaza kholo ♡</button>
+   <div id="doorMessage" class="message-box hidden">Ananya, main nahi jaanta ki aane wala saal humare liye kitni kahaniyan lekar aayega. Bas itna chahta hoon ki har mushkil mein hum ek doosre ko samjhein, ek doosre ka saath dein, aur chhoti-chhoti khushiyon ko milkar celebrate karein. Tumhari smile meri favourite cheezon mein se ek hai. ♡</div>
+   <button id="doorNext" class="hidden">Agla surprise ✨</button>
+  </section>
+
+  <section id="s4" class="hidden">
+   <h2>Har taare mein yaad</h2><p class="sub">Chamakte taaron ko ek-ek karke tap karo. Har taara ek message chhupaye hai.</p>
+   <div class="string-area" style="height:210px">
+    <svg class="string-svg" viewBox="0 0 320 210">
+     <path d="M52 70 L120 35 L185 75 L252 35" fill="none" stroke="#e7d9aa" stroke-width="1.5" opacity=".55"/>
+     <g id="stars">
+      <text class="starTap" x="52" y="77" font-size="29" text-anchor="middle">✦</text>
+      <text class="starTap" x="120" y="42" font-size="29" text-anchor="middle">✦</text>
+      <text class="starTap" x="185" y="82" font-size="29" text-anchor="middle">✦</text>
+      <text class="starTap" x="252" y="42" font-size="29" text-anchor="middle">✦</text>
+     </g>
+    </svg>
+   </div>
+   <div class="progress" id="starProgress">0 / 4 MESSAGES FOUND</div>
+   <div class="message-box" id="starMessage">Pehle kisi chamakte taare ko chuno…</div>
+   <button id="starNext" disabled>Jugnu pakdo ✨</button>
+  </section>
+
+  <section id="s5" class="hidden">
+   <h2>Jugnu pakdo</h2><p class="sub">Chhote-chhote jugnu pakad kar jar mein daalo. Har jugnu ke saath ek message milega.</p>
+   <div class="jar" id="jar"></div>
+   <div class="progress" id="flyProgress">0 / 5 JUGNU PAKDE</div>
+   <div class="message-box" id="flyMessage">Jugnu ko tap karo aur jar mein bhejo. 🧚</div>
+   <div id="flies" style="position:relative;width:100%;height:100px"></div>
+   <button id="flyNext" disabled>Agla surprise ♡</button>
+  </section>
+
+  <section id="s6" class="hidden">
+   <h2>Ab foonk maaro</h2><p class="sub">Mic permission allow karo, phir phone ke mic ke paas halki si phoonk maaro — ya button se countdown start karo.</p>
+   <div class="blow-orb"><div class="balloon"></div></div>
+   <div class="message-box" id="micStatus">Mic abhi start nahi hua.</div>
+   <button id="micStart">Mic on karo 🎙</button>
+   <button id="manualCountdown" class="ghost">Mic ke bina continue</button>
+   <div class="toast" id="micToast"></div>
+  </section>
+
+  <section id="s7" class="hidden">
+   <div class="sub">Aankhein band karo… ek wish maango.</div>
+   <div class="count" id="count">3</div>
+   <h1 id="newYearTitle" class="hidden">Happy New Year!</h1>
+   <div class="bigyear hidden" id="newYearNum">2027</div>
+   <div class="nameglow hidden" id="newYearName">Ananya ♡</div>
+   <div class="message-box hidden" id="newYearLine">May this year bring you the happiest little moments.</div>
+   <button id="promiseNext" class="hidden">Ab tumhari baari ♡</button>
+  </section>
+
+  <section id="s8" class="hidden">
+   <h2>Hamare vaade</h2><p class="sub">Ab tumhari baari, Ananya. Yash ke liye apna ek chhota sa promise likho.</p>
+   <div class="promise-card"><strong>YASH KA VAADA</strong><p>Choosing you, every day. Holding your hand through the little ups and downs. Making more memories, and always trying to understand you. ♡</p></div>
+   <label for="herPromise">ANANYA KA VAADA</label>
+   <textarea id="herPromise" placeholder="Yash, mera tumse vaada hai…"></textarea>
+   <button id="savePromise">Mera vaada save karo ♡</button>
+   <div class="toast" id="promiseToast"></div>
+   <button id="sharePromise" class="secondary hidden">WhatsApp par Yash ko bhejo</button>
+  </section>
+
+  <section id="s9" class="hidden">
+   <div class="sub">One last little note…</div>
+   <h1>For you,</h1><div class="nameglow">Ananya ♡</div>
+   <div class="message-box" style="font-family:'Cormorant Garamond',serif;font-size:19px;line-height:1.65">
+    Thank you for being a part of my days, my smiles and my little world. I don't need a perfect year; I just hope we keep learning, laughing, understanding each other and making memories together. If there is one thing I want to carry into every new year, it is the happiness of choosing you again and again.
+    <br><br><span style="color:#ffdf7a;font-style:italic;font-size:23px">“In every new beginning, my favourite wish is still you.”</span>
+   </div>
+   <div class="script" style="font-family:'Great Vibes',cursive;font-size:34px">With love, Yash</div>
+   <div class="footer">OUR LITTLE 2027 · JUST FOR YOU</div>
+  </section>
+ </div><div class="polaroid-label" id="polaroidLabel">ek chhota sa khat</div></div>
+ <div class="caption" id="caption">A little surprise is waiting for you…</div>
+</main>
+<script>
+const ids=['s0','s1','s2','s3','s4','s5','s6','s7','s8','s9'];
+const labels=['ek chhota sa khat','happy new year','dil banao','darwaza kholo','har taare mein yaad','jugnu pakdo','vaade wali lantern','2027','tumhari baari','aakhri khat'];
+const captions=['Lifafa kholo ♡','Happy New Year, Ananya!','Pehle ungli se ek dil banao','Phir darwaza khulega','Har taare par ek yaad','Phir jugnu pakadne hain','Mic pe phoonk maaro','Happy New Year 2027','Ab tum apna vaada likho','With love, Yash'];
+let current=0;
+function go(n){ids.forEach((id,i)=>document.getElementById(id).classList.toggle('hidden',i!==n));current=n;document.getElementById('polaroidLabel').textContent=labels[n];document.getElementById('caption').textContent=captions[n];}
+function sparkles(){for(let i=0;i<20;i++){let s=document.createElement('i');s.textContent=['✦','·','✧'][i%3];s.style.cssText=`position:fixed;z-index:8;left:${Math.random()*100}vw;top:105vh;color:${i%2?'#ffe69b':'#ffb4ce'};font-size:${10+Math.random()*15}px;pointer-events:none;animation:riseSpark ${3+Math.random()*4}s linear forwards`;document.body.appendChild(s);setTimeout(()=>s.remove(),7500)}}
+const style=document.createElement('style');style.textContent='@keyframes riseSpark{to{transform:translateY(-120vh) rotate(300deg);opacity:0}}';document.head.appendChild(style);
+function goSpark(n){go(n);sparkles()}
+document.getElementById('openEnvelope').onclick=()=>{document.getElementById('envelope').classList.add('open');setTimeout(()=>goSpark(1),850)};
+document.getElementById('envelope').onclick=()=>document.getElementById('openEnvelope').click();
+document.getElementById('skyTap').onclick=()=>{sparkles();document.getElementById('skyTap').textContent='💫'};
+document.getElementById('toHeart').onclick=()=>go(2);
+let tracing=false,drawProgress=0;
+const drawArea=document.getElementById('drawArea'),heartPath=document.getElementById('heartPath'),heartDone=document.getElementById('heartDone');
+drawArea.addEventListener('pointerdown',e=>{tracing=true;drawArea.setPointerCapture(e.pointerId)});
+drawArea.addEventListener('pointermove',e=>{if(!tracing)return;drawProgress=Math.min(360,drawProgress+9);heartPath.style.strokeDashoffset=360-drawProgress;if(drawProgress>230){heartPath.classList.add('drawn');heartDone.disabled=false;document.getElementById('heartHint').textContent='Awww, dil ban gaya! ♡'}});
+drawArea.addEventListener('pointerup',()=>tracing=false);
+heartDone.onclick=()=>goSpark(3);
+document.getElementById('openDoor').onclick=()=>{document.getElementById('door').classList.add('open');document.getElementById('doorMessage').classList.remove('hidden');document.getElementById('doorNext').classList.remove('hidden');document.getElementById('openDoor').classList.add('hidden')};
+document.getElementById('door').onclick=()=>document.getElementById('openDoor').click();
+document.getElementById('doorNext').onclick=()=>go(4);
+const starMessages=['Tumhari hansi mere din ka sabse pyara hissa hai. ♡','Mujhe tumhari chhoti-chhoti baatein bhi yaad rehti hain. ✨','Chahe din kaisa bhi ho, tumse baat karke achha lagta hai. 🌙','2027 mein tumhare saath aur khoobsurat yaadein banana chahta hoon. 🏮'];
+let starFound=new Set();
+document.querySelectorAll('.starTap').forEach((el,i)=>{el.style.cursor='pointer';el.style.fill='#ffe078';el.style.filter='drop-shadow(0 0 8px #ffdf79)';el.onclick=()=>{if(starFound.has(i))return;starFound.add(i);el.textContent='★';document.getElementById('starMessage').textContent=starMessages[i];document.getElementById('starProgress').textContent=`${starFound.size} / 4 MESSAGES FOUND`;if(starFound.size===4)document.getElementById('starNext').disabled=false}});
+document.getElementById('starNext').onclick=()=>{go(5);spawnFlies()};
+const flyMessages=['Main tumhari har chhoti jeet celebrate karna chahta hoon. 🌟','Tumhari baatein mere liye important hain. ♡','Main chahta hoon hum hamesha ek doosre ko samjhein.','Har naye saal mein tumhare saath nayi memories. 🏮','Choosing you, today and every tomorrow. ♾️'];
+let caught=0;
+function spawnFlies(){const area=document.getElementById('flies');area.innerHTML='';for(let i=0;i<5;i++){let f=document.createElement('button');f.className='firefly';f.style.cs
